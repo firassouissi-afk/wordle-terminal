@@ -1,0 +1,12 @@
+apple
+brave
+crane
+flute
+grape
+house
+lemon
+plant
+river
+stone
+trace
+world
