@@ -27,6 +27,13 @@ python main.py
 
 Enter a five-letter word at each prompt. `G` means a correct position, `Y` means the letter occurs elsewhere, and `-` means it is absent.
 
+Example feedback without terminal colors:
+
+```text
+Guess 1/6: crane
+C:G R:G A:G N:G E:G
+```
+
 ## How it works
 
 Feedback is computed in two passes: exact-position matches are removed first, then remaining target-letter counts determine misplaced matches. This handles repeated letters correctly.
@@ -34,9 +41,11 @@ Feedback is computed in two passes: exact-position matches are removed first, th
 ## Project structure
 
 ```text
-main.py
-words.txt
-tests/
+02-wordle-terminal/
+├── main.py
+├── words.txt
+└── tests/
+    └── test_wordle.py
 ```
 
 ## Running the tests
